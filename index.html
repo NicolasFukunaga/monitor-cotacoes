@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Monitor de Cotações</title>
+    <link rel="icon" href="./assets/pngsetafinanceira.png">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="topo">
+            <h1>Monitor de Cotações</h1>
+            <p>Acompanhamento inteligente de moedas em tempo real</p>
+        </header>
+
+        <section class="painel-cotacao">
+
+            <div class="card-cotacao">
+
+                <h2>Monitor de Moedas</h2>
+
+                <select id="moeda">
+
+                    <option value="USD-BRL">
+                        Dólar (USD)
+                    </option>
+
+                    <option value="EUR-BRL">
+                        Euro (EUR)
+                    </option>
+
+                    <option value="GBP-BRL">
+                        Libra (GBP)
+                    </option>
+
+                    <option value="BTC-BRL">
+                        Bitcoin (BTC)
+                    </option>
+
+                </select>
+
+                <span id="valor-moeda">
+                    R$ 0,00
+                </span>
+
+                <p id="atualizacao">
+                    Última atualização: --
+                </p>
+
+                <canvas id="grafico"></canvas>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
